@@ -1,0 +1,40 @@
+name: face_env
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - scipy
+  - pandas
+  - scikit-learn
+  - pillow
+  - opencv
+  - pytorch
+  - torchvision
+  - torchaudio
+  - cpuonly
+  - pip:
+      - tensorflow==2.20.0
+      - deepface==0.0.96
+      - retina-face==0.0.17
+      - mtcnn==1.0.0
+      - facenet-pytorch==2.5.3
+      - tqdm
+      - requests
+      - rich
+      - fire
+      - gdown
+      - Flask
+      - flask-cors
+      - protobuf==4.25.4
+      - termcolor
+      - markdown
+      - markdown-it-py
+      - Werkzeug
+      - h5py
+      - sympy
+      - packaging
